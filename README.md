@@ -110,5 +110,3 @@ Potential extensions to this work include:
 - Open-source deep learning community
 
 This project was developed collaboratively as part of an academic deep learning course project.
-
-For the original team repository and implementation, refer to [Multimodal Dyslexia Detection](https://github.com/JosheniKS23/multimodal-dyslexia-detection_DL).
